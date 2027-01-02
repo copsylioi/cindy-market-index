@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2027-01-01T00:59:06.908Z",
+ "generated": "2027-01-02T00:58:48.777Z",
  "params": {
   "min_stars": 20,
   "list_min_stars": 100,
@@ -17,247 +17,247 @@
   "max_skills": 50000
  },
  "counts": {
-  "repos": 3873,
+  "repos": 3875,
   "plugins": 111,
   "plugin_subs": 64,
-  "skill_repos": 3560,
-  "skills": 47539,
-  "skills_found": 55809,
+  "skill_repos": 3562,
+  "skills": 47583,
+  "skills_found": 53721,
   "lists": 221,
-  "dropped": 127
+  "dropped": 125
  },
  "stats": {
-  "rest": 814,
-  "search": 96,
+  "rest": 749,
+  "search": 97,
   "code": 4,
-  "graphql": 525,
+  "graphql": 426,
   "retries": 0,
-  "seconds": 720
+  "seconds": 668
  },
  "shards": [
   {
    "f": "shard-00.json",
-   "h": "17371fb5b2209bca",
-   "bytes": 679042,
-   "repos": 136,
-   "skills": 2351
+   "h": "0d72fe25b271bc27",
+   "bytes": 680003,
+   "repos": 137,
+   "skills": 2353
   },
   {
    "f": "shard-01.json",
-   "h": "73dcd0bf9a183df6",
-   "bytes": 535127,
-   "repos": 122,
-   "skills": 1868
+   "h": "4b40fc9854b5d07c",
+   "bytes": 536442,
+   "repos": 123,
+   "skills": 1871
   },
   {
    "f": "shard-02.json",
-   "h": "86b4c65d287a01ec",
-   "bytes": 400366,
+   "h": "93d4b2798bb93111",
+   "bytes": 399849,
    "repos": 107,
-   "skills": 1293
+   "skills": 1292
   },
   {
    "f": "shard-03.json",
-   "h": "ad3a14ec06f8ee22",
+   "h": "f9566a097dba8ec6",
    "bytes": 535992,
    "repos": 130,
    "skills": 1759
   },
   {
    "f": "shard-04.json",
-   "h": "be9525997e2f06d5",
-   "bytes": 375125,
-   "repos": 98,
-   "skills": 1228
+   "h": "ee46cd075724c1b4",
+   "bytes": 372740,
+   "repos": 97,
+   "skills": 1220
   },
   {
    "f": "shard-05.json",
-   "h": "b1d301964733c0cd",
-   "bytes": 486815,
-   "repos": 109,
-   "skills": 1634
+   "h": "70904b1d1f578b79",
+   "bytes": 479680,
+   "repos": 108,
+   "skills": 1605
   },
   {
    "f": "shard-06.json",
-   "h": "3e61043ff55aab41",
-   "bytes": 455378,
-   "repos": 126,
-   "skills": 1499
+   "h": "6fc02827de50621d",
+   "bytes": 458952,
+   "repos": 127,
+   "skills": 1512
   },
   {
    "f": "shard-07.json",
-   "h": "a21859330912548c",
-   "bytes": 474933,
-   "repos": 113,
-   "skills": 1502
+   "h": "06b237728da10d4d",
+   "bytes": 479925,
+   "repos": 112,
+   "skills": 1523
   },
   {
    "f": "shard-08.json",
-   "h": "e30f0c70cac6addd",
-   "bytes": 430855,
+   "h": "7d6a899b3511d343",
+   "bytes": 430924,
    "repos": 122,
-   "skills": 1383
+   "skills": 1382
   },
   {
    "f": "shard-09.json",
-   "h": "47e6ab2e573c53dc",
-   "bytes": 264293,
+   "h": "ed2ec4616434b223",
+   "bytes": 264294,
    "repos": 122,
    "skills": 798
   },
   {
    "f": "shard-10.json",
-   "h": "2b9e89ba19c2d4fa",
-   "bytes": 325277,
-   "repos": 110,
-   "skills": 1039
+   "h": "062ed0fc40054229",
+   "bytes": 328193,
+   "repos": 112,
+   "skills": 1046
   },
   {
    "f": "shard-11.json",
-   "h": "ade3e4862b44c9ed",
-   "bytes": 356022,
-   "repos": 122,
-   "skills": 1217
+   "h": "13506b475579008d",
+   "bytes": 356979,
+   "repos": 123,
+   "skills": 1219
   },
   {
    "f": "shard-12.json",
-   "h": "ff93b0c8f2a2d823",
-   "bytes": 333318,
-   "repos": 106,
-   "skills": 1075
+   "h": "46a0e6e8f491b572",
+   "bytes": 332321,
+   "repos": 105,
+   "skills": 1073
   },
   {
    "f": "shard-13.json",
-   "h": "3f98430426c639e1",
-   "bytes": 493856,
-   "repos": 127,
-   "skills": 1647
+   "h": "61551a5348fdc36e",
+   "bytes": 480064,
+   "repos": 124,
+   "skills": 1582
   },
   {
    "f": "shard-14.json",
-   "h": "1d133e8d0b9d060a",
-   "bytes": 324738,
-   "repos": 108,
-   "skills": 1023
+   "h": "9923fbe2e8d08a07",
+   "bytes": 325768,
+   "repos": 107,
+   "skills": 1028
   },
   {
    "f": "shard-15.json",
-   "h": "2d8bfa3734d34594",
-   "bytes": 435735,
+   "h": "a77816af53c63cd2",
+   "bytes": 441031,
    "repos": 114,
-   "skills": 1426
+   "skills": 1449
   },
   {
    "f": "shard-16.json",
-   "h": "afd7fe4a7f284e0f",
-   "bytes": 448650,
-   "repos": 126,
-   "skills": 1437
+   "h": "02abdb481d16df1f",
+   "bytes": 462988,
+   "repos": 129,
+   "skills": 1488
   },
   {
    "f": "shard-17.json",
-   "h": "3bf7468e5c33b724",
-   "bytes": 529815,
+   "h": "d08b38dc52e93ebc",
+   "bytes": 530075,
    "repos": 123,
-   "skills": 1739
+   "skills": 1740
   },
   {
    "f": "shard-18.json",
-   "h": "166786594fc798b1",
-   "bytes": 592427,
+   "h": "a44d53f62ba8b7e4",
+   "bytes": 592536,
    "repos": 129,
    "skills": 1971
   },
   {
    "f": "shard-19.json",
-   "h": "e8b39ab7d1a178d1",
-   "bytes": 528413,
-   "repos": 126,
-   "skills": 1720
+   "h": "b7bf96fa9964db2a",
+   "bytes": 525917,
+   "repos": 125,
+   "skills": 1715
   },
   {
    "f": "shard-20.json",
-   "h": "1ed6b226c0fcc598",
-   "bytes": 548254,
-   "repos": 132,
-   "skills": 1801
+   "h": "23acb78caf0a8146",
+   "bytes": 553360,
+   "repos": 134,
+   "skills": 1817
   },
   {
    "f": "shard-21.json",
-   "h": "9c824eaacb05564b",
-   "bytes": 312382,
-   "repos": 108,
+   "h": "7a1c66d788e3ee5e",
+   "bytes": 311894,
+   "repos": 107,
    "skills": 988
   },
   {
    "f": "shard-22.json",
-   "h": "60381e5797a7d450",
-   "bytes": 531615,
-   "repos": 119,
-   "skills": 1640
+   "h": "24f22f6b6f273b25",
+   "bytes": 533241,
+   "repos": 121,
+   "skills": 1643
   },
   {
    "f": "shard-23.json",
-   "h": "331f0c0113622933",
-   "bytes": 450298,
+   "h": "ffa15751d5cc7842",
+   "bytes": 450410,
    "repos": 123,
    "skills": 1455
   },
   {
    "f": "shard-24.json",
-   "h": "ea7298dd7af72c80",
+   "h": "3a8dfabf1cd9415d",
    "bytes": 429601,
    "repos": 135,
    "skills": 1391
   },
   {
    "f": "shard-25.json",
-   "h": "1e3d36d1b2913b11",
-   "bytes": 607461,
-   "repos": 145,
+   "h": "155d0effeabd8c2d",
+   "bytes": 607130,
+   "repos": 144,
    "skills": 2061
   },
   {
    "f": "shard-26.json",
-   "h": "a248153da511c78c",
-   "bytes": 585707,
+   "h": "98ff95d849875195",
+   "bytes": 585712,
    "repos": 126,
    "skills": 1970
   },
   {
    "f": "shard-27.json",
-   "h": "cb853edab88864e3",
-   "bytes": 475333,
-   "repos": 127,
-   "skills": 1637
+   "h": "d5a51cbc9d66a608",
+   "bytes": 471807,
+   "repos": 126,
+   "skills": 1621
   },
   {
    "f": "shard-28.json",
-   "h": "a8b94301013a9932",
-   "bytes": 351497,
+   "h": "9973037ce1194a9d",
+   "bytes": 351546,
    "repos": 123,
-   "skills": 1062
+   "skills": 1063
   },
   {
    "f": "shard-29.json",
-   "h": "8bbf78183063bcf2",
-   "bytes": 461996,
-   "repos": 111,
-   "skills": 1497
+   "h": "65a24e46df8088ca",
+   "bytes": 467755,
+   "repos": 112,
+   "skills": 1519
   },
   {
    "f": "shard-30.json",
-   "h": "ada0c03bee1c7cc2",
-   "bytes": 362251,
+   "h": "60fdca8e4eb45302",
+   "bytes": 362291,
    "repos": 126,
    "skills": 1198
   },
   {
    "f": "shard-31.json",
-   "h": "87744251810a3186",
-   "bytes": 380298,
+   "h": "c89c5058f6368833",
+   "bytes": 380559,
    "repos": 122,
-   "skills": 1230
+   "skills": 1231
   }
  ]
 }
